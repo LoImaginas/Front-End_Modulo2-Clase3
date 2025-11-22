@@ -1,0 +1,41 @@
+body{
+    background-image: url('../imgs/pattern-3.webp');
+}
+html {
+  font-family: sans-serif
+}
+
+nav {
+    color:darkslateblue
+}
+
+footer {
+    color:darkblue;
+    text-align: center;
+    
+}
+.indice-1{
+    color: yellow;
+        background-color: rgb(51, 129, 51);
+        padding: 30px 50px 30px 50px;
+        border-top: 20px solid blueviolet;
+        border-left: 15px solid green;
+        border-bottom: 20px solid indigo;
+        border-right: 15px solid darkgreen;
+        width: 300px;
+        text-align: center;
+        margin-left: 33%;
+
+}
+#titulo{
+    text-align: center;
+}
+footer ul {
+    list-style-position: inside;
+    padding: 0;
+    text-align: center;
+}
+
+footer li {
+    display: list-item;
+}
